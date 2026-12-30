@@ -1690,6 +1690,18 @@ section,
   transform: translateY(0);
 }
 
+/* Texto del visor de imagenes (GLightbox) legible sobre el tema oscuro */
+@media (min-width: 769px) {
+  .glightbox-container .gslide-description {
+    background: #1f1f1f;
+  }
+}
+
+.glightbox-container .gslide-title,
+.glightbox-container .gslide-desc {
+  color: #ffffff;
+}
+
 /*--------------------------------------------------------------
 # Services Section
 --------------------------------------------------------------*/
